@@ -1,0 +1,5 @@
+Big Data Analytics Activity
+Hadoop Distributed File System (HDFS)
+Experiment: File Management Operations
+Operations: Upload, Copy, Retrieve and Delete
+Enhancements: File Listing, Metadata, Permissions and Integrity Verification
